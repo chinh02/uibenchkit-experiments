@@ -62,6 +62,7 @@ MODEL_DISPLAY_NAMES = {
     "mistral-mistral-large-3-675b-instruct": "Mistral-Large-3",
     "us-meta-llama4-maverick-17b-instruct-v1-0": "Llama4-Maverick-17B",
     "qwen-qwen3-vl-235b-a22b": "Qwen3-VL-235B",
+    "gemma-4-12b-it-qat-w4a16-ct": "Gemma-4-12B-IT-QAT",
 }
 
 # Organization mapping
@@ -74,6 +75,7 @@ MODEL_ORGANIZATIONS = {
     "mistral": "Mistral AI",
     "llama": "Meta",
     "qwen": "Alibaba",
+    "gemma": "Google",
 }
 
 # ============================================================
@@ -629,6 +631,28 @@ def _compute_token_split(folder: Path, cost_data: dict) -> Optional[tuple]:
         optimize_text = (uic["optimize"] * optimize_calls) + optimize_html_tokens
         total_text = leaf_text + optimize_text
         return (total_text, total_prompt - total_text)
+
+    elif method == "chromacoder":
+        if num_instances == 0:
+            return None
+        prompt_files = (sorted(folder.glob("chromacoder_prompts/*.txt"))
+                        or sorted(folder.rglob("*_chromacoder_prompt.txt")))
+        if not prompt_files:
+            return None
+        text_total = 0
+        instances_with_prompt = 0
+        for fpath in prompt_files:
+            try:
+                text_total += len(enc.encode(fpath.read_text(encoding="utf-8", errors="ignore")))
+                instances_with_prompt += 1
+            except Exception:
+                continue
+        if instances_with_prompt == 0:
+            return None
+        if instances_with_prompt < num_instances:
+            avg = text_total / instances_with_prompt
+            text_total += int(avg * (num_instances - instances_with_prompt))
+        return (text_total, total_prompt - text_total)
 
     return None
 
