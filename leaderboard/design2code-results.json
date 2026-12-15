@@ -1,6 +1,6 @@
 {
   "name": "design2code",
-  "lastUpdated": "2026-03-08T11:48:05Z",
+  "lastUpdated": "2026-11-10T00:33:07Z",
   "results": [
     {
       "dataset": "design2code",
@@ -62,6 +62,64 @@
         "Pro"
       ],
       "run_id": "design2code_direct_gemini-3-pro-preview_20260110_030925"
+    },
+    {
+      "dataset": "design2code",
+      "method": "chromacoder",
+      "model": "Gemma-4-12B-IT-QAT",
+      "model_date": "2026-11-10",
+      "model_date_source": "run_timestamp",
+      "code_similarity": "20.70%",
+      "clip": "84.69%",
+      "block_match": "93.01%",
+      "text": "98.21%",
+      "position": "89.51%",
+      "color": "89.74%",
+      "fg_clip": "91.18%",
+      "clip_all": "84.69%",
+      "code_similarity_all": "20.70%",
+      "block_match_all": "93.01%",
+      "text_all": "98.21%",
+      "position_all": "89.51%",
+      "color_all": "89.74%",
+      "fg_clip_all": "91.18%",
+      "text_prompt_tokens_per_instance": 500.13,
+      "vision_prompt_tokens_per_instance": 307.46,
+      "response_tokens_per_instance": 1883.59,
+      "org": "Google",
+      "tags": [
+        "chromacoder"
+      ],
+      "run_id": "design2code_chromacoder_gemma-4-12b-it-qat-w4a16-ct_20261110_003307"
+    },
+    {
+      "dataset": "design2code",
+      "method": "direct",
+      "model": "Gemma-4-12B-IT-QAT",
+      "model_date": "2026-11-10",
+      "model_date_source": "run_timestamp",
+      "code_similarity": "17.96%",
+      "clip": "83.86%",
+      "block_match": "81.12%",
+      "text": "95.01%",
+      "position": "89.96%",
+      "color": "81.61%",
+      "fg_clip": "90.56%",
+      "clip_all": "83.86%",
+      "code_similarity_all": "17.96%",
+      "block_match_all": "81.12%",
+      "text_all": "95.01%",
+      "position_all": "89.96%",
+      "color_all": "81.61%",
+      "fg_clip_all": "90.56%",
+      "text_prompt_tokens_per_instance": 76.0,
+      "vision_prompt_tokens_per_instance": 276.44,
+      "response_tokens_per_instance": 1556.64,
+      "org": "Google",
+      "tags": [
+        "direct"
+      ],
+      "run_id": "design2code_direct_gemma-4-12b-it-qat-w4a16-ct_20261110_003307"
     },
     {
       "dataset": "design2code",

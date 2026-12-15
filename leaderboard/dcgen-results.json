@@ -1,6 +1,6 @@
 {
   "name": "dcgen",
-  "lastUpdated": "2026-03-10T06:31:55Z",
+  "lastUpdated": "2026-11-10T00:33:07Z",
   "results": [
     {
       "dataset": "dcgen",
@@ -278,6 +278,35 @@
     },
     {
       "dataset": "dcgen",
+      "method": "chromacoder",
+      "model": "Gemma-4-12B-IT-QAT",
+      "model_date": "2026-11-10",
+      "model_date_source": "run_timestamp",
+      "code_similarity": "13.29%",
+      "clip": "82.50%",
+      "block_match": "73.98%",
+      "text": "91.03%",
+      "position": "76.75%",
+      "color": "81.44%",
+      "fg_clip": "88.43%",
+      "clip_all": "82.50%",
+      "code_similarity_all": "13.29%",
+      "block_match_all": "73.56%",
+      "text_all": "90.51%",
+      "position_all": "76.31%",
+      "color_all": "80.98%",
+      "fg_clip_all": "87.92%",
+      "text_prompt_tokens_per_instance": 1059.77,
+      "vision_prompt_tokens_per_instance": 237.02,
+      "response_tokens_per_instance": 3221.51,
+      "org": "Google",
+      "tags": [
+        "chromacoder"
+      ],
+      "run_id": "dcgen_chromacoder_gemma-4-12b-it-qat-w4a16-ct_20261110_003307"
+    },
+    {
+      "dataset": "dcgen",
       "method": "direct",
       "model": "Grok-4",
       "model_date": "2026-01-21",
@@ -304,6 +333,35 @@
         "direct"
       ],
       "run_id": "dcgen_direct_grok-4_20260121_012757"
+    },
+    {
+      "dataset": "dcgen",
+      "method": "direct",
+      "model": "Gemma-4-12B-IT-QAT",
+      "model_date": "2026-11-10",
+      "model_date_source": "run_timestamp",
+      "code_similarity": "10.96%",
+      "clip": "81.02%",
+      "block_match": "52.97%",
+      "text": "78.06%",
+      "position": "71.09%",
+      "color": "65.80%",
+      "fg_clip": "87.55%",
+      "clip_all": "81.02%",
+      "code_similarity_all": "10.96%",
+      "block_match_all": "52.67%",
+      "text_all": "77.61%",
+      "position_all": "70.68%",
+      "color_all": "65.42%",
+      "fg_clip_all": "87.05%",
+      "text_prompt_tokens_per_instance": 76.0,
+      "vision_prompt_tokens_per_instance": 272.36,
+      "response_tokens_per_instance": 2698.4,
+      "org": "Google",
+      "tags": [
+        "direct"
+      ],
+      "run_id": "dcgen_direct_gemma-4-12b-it-qat-w4a16-ct_20261110_003307"
     },
     {
       "dataset": "dcgen",
